@@ -3,7 +3,12 @@
 把需求分析、技术方案、培训文档、开题报告、工作材料等提炼成**讲得全、对得上口、凝练且可溯源**的 PPT 内容，并自动排成可编辑的 PPT（模型选版式、程序画图，原生形状，42 个版式，同一版式自动换外观）。所有模型调用走 DeepSeek（OpenAI 兼容接口）；智能体只负责与用户沟通和运行命令，因此可以移植到任何能执行命令的智能体上。
 
 - 给智能体看的说明：`SKILL.md`
-- 版本变化与设计原因：`CHANGELOG.md`
+
+## 在线试用（免本地安装）
+
+如果只是想先试跑效果或不想在本地配置 Python 环境，可以直接在浏览器中[上传文档在线生成可编辑 PPT](https://socialistic.ai/zh/skill/ppt-builder-e3eb92?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)，体验从通读、大纲确认到输出 `.pptx` 与《注意事项.md》的完整流程。
+
+[![Try PPT 内容提炼与排版 on Socialistic](https://socialistic.ai/api/embed/ppt-builder-e3eb92?lang=zh)](https://socialistic.ai/zh/skill/ppt-builder-e3eb92?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
 
 ## 1. 安装
 
